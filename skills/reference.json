@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "title": "NYshift reference shelf",
+  "page": "https://nyshift.com/skills/reference/",
+  "list": "@0xclayo’s list of 20 design repos",
+  "listUrl": "https://x.com/0xclayo/status/2132240846791774615",
+  "added": "2026-12-14",
+  "count": 20,
+  "groups": [
+    {
+      "name": "Type",
+      "slug": "type",
+      "description": "Fonts for headlines, interfaces and code.",
+      "skills": [
+        {
+          "id": "maple-mono",
+          "title": "Maple Mono",
+          "summary": "Use a rounded monospace font with ligatures for code and labels.",
+          "author": "subframe7536",
+          "repoUrl": "https://github.com/subframe7536/maple-font",
+          "license": "OFL-1.1",
+          "page": "https://nyshift.com/skills/maple-mono/",
+          "rawUrl": "https://nyshift.com/skills/raw/maple-mono.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill maple-mono"
+        },
+        {
+          "id": "mona-sans",
+          "title": "Mona Sans",
+          "summary": "Set headlines and interface text in GitHub’s variable sans.",
+          "author": "GitHub",
+          "repoUrl": "https://github.com/github/mona-sans",
+          "license": "OFL-1.1",
+          "page": "https://nyshift.com/skills/mona-sans/",
+          "rawUrl": "https://nyshift.com/skills/raw/mona-sans.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill mona-sans"
+        },
+        {
+          "id": "departure-mono",
+          "title": "Departure Mono",
+          "summary": "Add a pixel monospace accent with a lo-fi, techy feel.",
+          "author": "rektdeckard",
+          "repoUrl": "https://github.com/rektdeckard/departure-mono",
+          "license": "OFL-1.1 (font), MIT (site)",
+          "page": "https://nyshift.com/skills/departure-mono/",
+          "rawUrl": "https://nyshift.com/skills/raw/departure-mono.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill departure-mono"
+        }
+      ]
+    },
+    {
+      "name": "Color",
+      "slug": "color",
+      "description": "Palettes and color mixing.",
+      "skills": [
+        {
+          "id": "flexoki",
+          "title": "Flexoki",
+          "summary": "Use a warm, ink-on-paper color scheme for reading and code.",
+          "author": "kepano",
+          "repoUrl": "https://github.com/kepano/flexoki",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/flexoki/",
+          "rawUrl": "https://nyshift.com/skills/raw/flexoki.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill flexoki"
+        },
+        {
+          "id": "spectral-js",
+          "title": "Spectral.js",
+          "summary": "Mix colors like real paint for palettes and gradients.",
+          "author": "rvanwijnen",
+          "repoUrl": "https://github.com/rvanwijnen/spectral.js",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/spectral-js/",
+          "rawUrl": "https://nyshift.com/skills/raw/spectral-js.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill spectral-js"
+        }
+      ]
+    },
+    {
+      "name": "Patterns & icons",
+      "slug": "patterns-icons",
+      "description": "Backgrounds, emoji and icon motion.",
+      "skills": [
+        {
+          "id": "pattern-craft",
+          "title": "Pattern Craft",
+          "summary": "Drop in a subtle CSS background pattern or gradient.",
+          "author": "megh-bari",
+          "repoUrl": "https://github.com/megh-bari/pattern-craft",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/pattern-craft/",
+          "rawUrl": "https://nyshift.com/skills/raw/pattern-craft.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill pattern-craft"
+        },
+        {
+          "id": "fluent-emoji",
+          "title": "Fluent Emoji",
+          "summary": "Use Microsoft’s 3D and flat emoji as friendly illustrations.",
+          "author": "Microsoft",
+          "repoUrl": "https://github.com/microsoft/fluentui-emoji",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/fluent-emoji/",
+          "rawUrl": "https://nyshift.com/skills/raw/fluent-emoji.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill fluent-emoji"
+        },
+        {
+          "id": "morphicons",
+          "title": "Morphicons",
+          "summary": "Morph one icon into another with spring physics.",
+          "author": "guillermolg00",
+          "repoUrl": "https://github.com/guillermolg00/morphicons",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/morphicons/",
+          "rawUrl": "https://nyshift.com/skills/raw/morphicons.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill morphicons"
+        }
+      ]
+    },
+    {
+      "name": "Motion & video",
+      "slug": "motion-video",
+      "description": "Animated videos, scroll pages and shot planning.",
+      "skills": [
+        {
+          "id": "motion-skills",
+          "title": "Motion skills",
+          "summary": "Make motion graphics and code-built videos that don’t feel stiff.",
+          "author": "iart-ai",
+          "repoUrl": "https://github.com/iart-ai/motion-skills",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/motion-skills/",
+          "rawUrl": "https://nyshift.com/skills/raw/motion-skills.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill motion-skills"
+        },
+        {
+          "id": "animate-video",
+          "title": "Animate video",
+          "summary": "Make a short animated video in code, cut to your music.",
+          "author": "cth9191",
+          "repoUrl": "https://github.com/cth9191/animate",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/animate-video/",
+          "rawUrl": "https://nyshift.com/skills/raw/animate-video.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill animate-video"
+        },
+        {
+          "id": "scroll-craft",
+          "title": "Scroll Craft",
+          "summary": "Build a premium scroll-driven landing page to a strict standard.",
+          "author": "nateherkai",
+          "repoUrl": "https://github.com/nateherkai/scroll-craft",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/scroll-craft/",
+          "rawUrl": "https://nyshift.com/skills/raw/scroll-craft.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill scroll-craft"
+        },
+        {
+          "id": "cozyclay",
+          "title": "CozyClay",
+          "summary": "Block a scene and plan camera moves before you generate video.",
+          "author": "HaD0Yun",
+          "repoUrl": "https://github.com/HaD0Yun/CozyClay",
+          "license": "AGPL-3.0-or-later",
+          "page": "https://nyshift.com/skills/cozyclay/",
+          "rawUrl": "https://nyshift.com/skills/raw/cozyclay.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill cozyclay"
+        }
+      ]
+    },
+    {
+      "name": "3D & WebGL",
+      "slug": "3d-webgl",
+      "description": "Three.js scenes, 3D components and shader effects.",
+      "skills": [
+        {
+          "id": "3dviz-pro-max",
+          "title": "3dviz Pro Max",
+          "summary": "Turn an idea into an explorable Three.js or Blender scene.",
+          "author": "viettranx",
+          "repoUrl": "https://github.com/viettranx/3dviz-pro-max",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/3dviz-pro-max/",
+          "rawUrl": "https://nyshift.com/skills/raw/3dviz-pro-max.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill 3dviz-pro-max"
+        },
+        {
+          "id": "threeui",
+          "title": "ThreeUI",
+          "summary": "Add a live, interactive Three.js component to a React page.",
+          "author": "MengTo",
+          "repoUrl": "https://github.com/MengTo/threeui",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/threeui/",
+          "rawUrl": "https://nyshift.com/skills/raw/threeui.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill threeui"
+        },
+        {
+          "id": "canvas-ui",
+          "title": "Canvas UI",
+          "summary": "Run WebGL effects over real HTML, or render a logo in 3D.",
+          "author": "DavidHDev",
+          "repoUrl": "https://github.com/DavidHDev/canvas-ui",
+          "license": "MIT + Commons Clause",
+          "page": "https://nyshift.com/skills/canvas-ui/",
+          "rawUrl": "https://nyshift.com/skills/raw/canvas-ui.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill canvas-ui"
+        }
+      ]
+    },
+    {
+      "name": "Components",
+      "slug": "components",
+      "description": "Ready-made React layouts and components.",
+      "skills": [
+        {
+          "id": "ui-layouts",
+          "title": "UI Layouts",
+          "summary": "Start a React page from animated layouts, sections, and blocks.",
+          "author": "UI Layouts",
+          "repoUrl": "https://github.com/ui-layouts/uilayouts",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/ui-layouts/",
+          "rawUrl": "https://nyshift.com/skills/raw/ui-layouts.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill ui-layouts"
+        },
+        {
+          "id": "smoothui",
+          "title": "SmoothUI",
+          "summary": "Add smoothly animated components to a React and Tailwind project.",
+          "author": "educlopez",
+          "repoUrl": "https://github.com/educlopez/smoothui",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/smoothui/",
+          "rawUrl": "https://nyshift.com/skills/raw/smoothui.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill smoothui"
+        }
+      ]
+    },
+    {
+      "name": "Workflow",
+      "slug": "workflow",
+      "description": "Mockups, design handoff and store screenshots.",
+      "skills": [
+        {
+          "id": "superdesign",
+          "title": "Superdesign",
+          "summary": "Explore several interface mockup directions on a canvas in your editor.",
+          "author": "Superdesign",
+          "repoUrl": "https://github.com/superdesigndev/superdesign",
+          "license": "AGPL-3.0 + commercial files",
+          "page": "https://nyshift.com/skills/superdesign/",
+          "rawUrl": "https://nyshift.com/skills/raw/superdesign.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill superdesign"
+        },
+        {
+          "id": "figma-to-code",
+          "title": "Figma to Code",
+          "summary": "Turn a Figma frame into starter code for web or mobile.",
+          "author": "bernaferrari",
+          "repoUrl": "https://github.com/bernaferrari/FigmaToCode",
+          "license": "GPL-3.0",
+          "page": "https://nyshift.com/skills/figma-to-code/",
+          "rawUrl": "https://nyshift.com/skills/raw/figma-to-code.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill figma-to-code"
+        },
+        {
+          "id": "app-store-screenshots",
+          "title": "App Store screenshots",
+          "summary": "Make App Store and Google Play screenshots from real app captures.",
+          "author": "ParthJadhav",
+          "repoUrl": "https://github.com/ParthJadhav/app-store-screenshots",
+          "license": "MIT",
+          "page": "https://nyshift.com/skills/app-store-screenshots/",
+          "rawUrl": "https://nyshift.com/skills/raw/app-store-screenshots.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill app-store-screenshots"
+        }
+      ]
+    }
+  ]
+}

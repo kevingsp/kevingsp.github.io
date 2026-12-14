@@ -3,186 +3,250 @@
   "listUrl": "https://x.com/0xclayo/status/2132240846791774615",
   "added": "2026-12-14",
   "note": "Reference cards: each SKILL.md points to an upstream repo, which keeps its own license. The animate card is installed as animate-video because this collection already has Emil Kowalski’s animate.",
+  "groups": [
+    {
+      "name": "Type",
+      "description": "Fonts for headlines, interfaces and code.",
+      "skills": [
+        "maple-mono",
+        "mona-sans",
+        "departure-mono"
+      ]
+    },
+    {
+      "name": "Color",
+      "description": "Palettes and color mixing.",
+      "skills": [
+        "flexoki",
+        "spectral-js"
+      ]
+    },
+    {
+      "name": "Patterns & icons",
+      "description": "Backgrounds, emoji and icon motion.",
+      "skills": [
+        "pattern-craft",
+        "fluent-emoji",
+        "morphicons"
+      ]
+    },
+    {
+      "name": "Motion & video",
+      "description": "Animated videos, scroll pages and shot planning.",
+      "skills": [
+        "motion-skills",
+        "animate-video",
+        "scroll-craft",
+        "cozyclay"
+      ]
+    },
+    {
+      "name": "3D & WebGL",
+      "description": "Three.js scenes, 3D components and shader effects.",
+      "skills": [
+        "3dviz-pro-max",
+        "threeui",
+        "canvas-ui"
+      ]
+    },
+    {
+      "name": "Components",
+      "description": "Ready-made React layouts and components.",
+      "skills": [
+        "ui-layouts",
+        "smoothui"
+      ]
+    },
+    {
+      "name": "Workflow",
+      "description": "Mockups, design handoff and store screenshots.",
+      "skills": [
+        "superdesign",
+        "figma-to-code",
+        "app-store-screenshots"
+      ]
+    }
+  ],
   "skills": {
-    "ui-layouts": {
-      "title": "UI Layouts",
-      "category": "Platform",
-      "author": "UI Layouts",
-      "authorKey": "ui-layouts",
-      "repoUrl": "https://github.com/ui-layouts/uilayouts",
-      "license": "MIT",
-      "summary": "Start a React page from animated layouts, sections, and blocks."
-    },
-    "smoothui": {
-      "title": "SmoothUI",
-      "category": "Platform",
-      "author": "educlopez",
-      "authorKey": "educlopez",
-      "repoUrl": "https://github.com/educlopez/smoothui",
-      "license": "MIT",
-      "summary": "Add smoothly animated components to a React and Tailwind project."
-    },
-    "canvas-ui": {
-      "title": "Canvas UI",
-      "category": "Motion",
-      "author": "DavidHDev",
-      "authorKey": "davidhdev",
-      "repoUrl": "https://github.com/DavidHDev/canvas-ui",
-      "license": "MIT + Commons Clause",
-      "summary": "Run WebGL effects over real HTML, or render a logo in 3D."
-    },
-    "motion-skills": {
-      "title": "Motion skills",
-      "category": "Motion",
-      "author": "iart-ai",
-      "authorKey": "iart-ai",
-      "repoUrl": "https://github.com/iart-ai/motion-skills",
-      "license": "MIT",
-      "summary": "Make motion graphics and code-built videos that don’t feel stiff."
-    },
-    "scroll-craft": {
-      "title": "Scroll Craft",
-      "category": "Motion",
-      "author": "nateherkai",
-      "authorKey": "nateherkai",
-      "repoUrl": "https://github.com/nateherkai/scroll-craft",
-      "license": "MIT",
-      "summary": "Build a premium scroll-driven landing page to a strict standard."
-    },
-    "animate-video": {
-      "title": "Animate video",
-      "category": "Motion",
-      "author": "cth9191",
-      "authorKey": "cth9191",
-      "repoUrl": "https://github.com/cth9191/animate",
-      "license": "MIT",
-      "summary": "Make a short animated video in code, cut to your music."
-    },
     "maple-mono": {
       "title": "Maple Mono",
-      "category": "Design",
       "author": "subframe7536",
       "authorKey": "subframe7536",
       "repoUrl": "https://github.com/subframe7536/maple-font",
       "license": "OFL-1.1",
-      "summary": "Use a rounded monospace font with ligatures for code and labels."
+      "summary": "Use a rounded monospace font with ligatures for code and labels.",
+      "group": "Type"
     },
     "mona-sans": {
       "title": "Mona Sans",
-      "category": "Design",
       "author": "GitHub",
       "authorKey": "github",
       "repoUrl": "https://github.com/github/mona-sans",
       "license": "OFL-1.1",
-      "summary": "Set headlines and interface text in GitHub’s variable sans."
+      "summary": "Set headlines and interface text in GitHub’s variable sans.",
+      "group": "Type"
     },
     "departure-mono": {
       "title": "Departure Mono",
-      "category": "Design",
       "author": "rektdeckard",
       "authorKey": "rektdeckard",
       "repoUrl": "https://github.com/rektdeckard/departure-mono",
       "license": "OFL-1.1 (font), MIT (site)",
-      "summary": "Add a pixel monospace accent with a lo-fi, techy feel."
-    },
-    "spectral-js": {
-      "title": "Spectral.js",
-      "category": "Design",
-      "author": "rvanwijnen",
-      "authorKey": "rvanwijnen",
-      "repoUrl": "https://github.com/rvanwijnen/spectral.js",
-      "license": "MIT",
-      "summary": "Mix colors like real paint for palettes and gradients."
+      "summary": "Add a pixel monospace accent with a lo-fi, techy feel.",
+      "group": "Type"
     },
     "flexoki": {
       "title": "Flexoki",
-      "category": "Design",
       "author": "kepano",
       "authorKey": "kepano",
       "repoUrl": "https://github.com/kepano/flexoki",
       "license": "MIT",
-      "summary": "Use a warm, ink-on-paper color scheme for reading and code."
+      "summary": "Use a warm, ink-on-paper color scheme for reading and code.",
+      "group": "Color"
+    },
+    "spectral-js": {
+      "title": "Spectral.js",
+      "author": "rvanwijnen",
+      "authorKey": "rvanwijnen",
+      "repoUrl": "https://github.com/rvanwijnen/spectral.js",
+      "license": "MIT",
+      "summary": "Mix colors like real paint for palettes and gradients.",
+      "group": "Color"
     },
     "pattern-craft": {
       "title": "Pattern Craft",
-      "category": "Design",
       "author": "megh-bari",
       "authorKey": "megh-bari",
       "repoUrl": "https://github.com/megh-bari/pattern-craft",
       "license": "MIT",
-      "summary": "Drop in a subtle CSS background pattern or gradient."
+      "summary": "Drop in a subtle CSS background pattern or gradient.",
+      "group": "Patterns & icons"
     },
     "fluent-emoji": {
       "title": "Fluent Emoji",
-      "category": "Design",
       "author": "Microsoft",
       "authorKey": "microsoft",
       "repoUrl": "https://github.com/microsoft/fluentui-emoji",
       "license": "MIT",
-      "summary": "Use Microsoft’s 3D and flat emoji as friendly illustrations."
+      "summary": "Use Microsoft’s 3D and flat emoji as friendly illustrations.",
+      "group": "Patterns & icons"
     },
     "morphicons": {
       "title": "Morphicons",
-      "category": "Motion",
       "author": "guillermolg00",
       "authorKey": "guillermolg00",
       "repoUrl": "https://github.com/guillermolg00/morphicons",
       "license": "MIT",
-      "summary": "Morph one icon into another with spring physics."
+      "summary": "Morph one icon into another with spring physics.",
+      "group": "Patterns & icons"
     },
-    "threeui": {
-      "title": "ThreeUI",
-      "category": "Platform",
-      "author": "MengTo",
-      "authorKey": "mengto",
-      "repoUrl": "https://github.com/MengTo/threeui",
+    "motion-skills": {
+      "title": "Motion skills",
+      "author": "iart-ai",
+      "authorKey": "iart-ai",
+      "repoUrl": "https://github.com/iart-ai/motion-skills",
       "license": "MIT",
-      "summary": "Add a live, interactive Three.js component to a React page."
+      "summary": "Make motion graphics and code-built videos that don’t feel stiff.",
+      "group": "Motion & video"
+    },
+    "animate-video": {
+      "title": "Animate video",
+      "author": "cth9191",
+      "authorKey": "cth9191",
+      "repoUrl": "https://github.com/cth9191/animate",
+      "license": "MIT",
+      "summary": "Make a short animated video in code, cut to your music.",
+      "group": "Motion & video"
+    },
+    "scroll-craft": {
+      "title": "Scroll Craft",
+      "author": "nateherkai",
+      "authorKey": "nateherkai",
+      "repoUrl": "https://github.com/nateherkai/scroll-craft",
+      "license": "MIT",
+      "summary": "Build a premium scroll-driven landing page to a strict standard.",
+      "group": "Motion & video"
     },
     "cozyclay": {
       "title": "CozyClay",
-      "category": "Motion",
       "author": "HaD0Yun",
       "authorKey": "had0yun",
       "repoUrl": "https://github.com/HaD0Yun/CozyClay",
       "license": "AGPL-3.0-or-later",
-      "summary": "Block a scene and plan camera moves before you generate video."
+      "summary": "Block a scene and plan camera moves before you generate video.",
+      "group": "Motion & video"
     },
     "3dviz-pro-max": {
       "title": "3dviz Pro Max",
-      "category": "Design",
       "author": "viettranx",
       "authorKey": "viettranx",
       "repoUrl": "https://github.com/viettranx/3dviz-pro-max",
       "license": "MIT",
-      "summary": "Turn an idea into an explorable Three.js or Blender scene."
+      "summary": "Turn an idea into an explorable Three.js or Blender scene.",
+      "group": "3D & WebGL"
+    },
+    "threeui": {
+      "title": "ThreeUI",
+      "author": "MengTo",
+      "authorKey": "mengto",
+      "repoUrl": "https://github.com/MengTo/threeui",
+      "license": "MIT",
+      "summary": "Add a live, interactive Three.js component to a React page.",
+      "group": "3D & WebGL"
+    },
+    "canvas-ui": {
+      "title": "Canvas UI",
+      "author": "DavidHDev",
+      "authorKey": "davidhdev",
+      "repoUrl": "https://github.com/DavidHDev/canvas-ui",
+      "license": "MIT + Commons Clause",
+      "summary": "Run WebGL effects over real HTML, or render a logo in 3D.",
+      "group": "3D & WebGL"
+    },
+    "ui-layouts": {
+      "title": "UI Layouts",
+      "author": "UI Layouts",
+      "authorKey": "ui-layouts",
+      "repoUrl": "https://github.com/ui-layouts/uilayouts",
+      "license": "MIT",
+      "summary": "Start a React page from animated layouts, sections, and blocks.",
+      "group": "Components"
+    },
+    "smoothui": {
+      "title": "SmoothUI",
+      "author": "educlopez",
+      "authorKey": "educlopez",
+      "repoUrl": "https://github.com/educlopez/smoothui",
+      "license": "MIT",
+      "summary": "Add smoothly animated components to a React and Tailwind project.",
+      "group": "Components"
     },
     "superdesign": {
       "title": "Superdesign",
-      "category": "Workflow",
       "author": "Superdesign",
       "authorKey": "superdesign",
       "repoUrl": "https://github.com/superdesigndev/superdesign",
       "license": "AGPL-3.0 + commercial files",
-      "summary": "Explore several interface mockup directions on a canvas in your editor."
-    },
-    "app-store-screenshots": {
-      "title": "App Store screenshots",
-      "category": "Platform",
-      "author": "ParthJadhav",
-      "authorKey": "parthjadhav",
-      "repoUrl": "https://github.com/ParthJadhav/app-store-screenshots",
-      "license": "MIT",
-      "summary": "Make App Store and Google Play screenshots from real app captures."
+      "summary": "Explore several interface mockup directions on a canvas in your editor.",
+      "group": "Workflow"
     },
     "figma-to-code": {
       "title": "Figma to Code",
-      "category": "Workflow",
       "author": "bernaferrari",
       "authorKey": "bernaferrari",
       "repoUrl": "https://github.com/bernaferrari/FigmaToCode",
       "license": "GPL-3.0",
-      "summary": "Turn a Figma frame into starter code for web or mobile."
+      "summary": "Turn a Figma frame into starter code for web or mobile.",
+      "group": "Workflow"
+    },
+    "app-store-screenshots": {
+      "title": "App Store screenshots",
+      "author": "ParthJadhav",
+      "authorKey": "parthjadhav",
+      "repoUrl": "https://github.com/ParthJadhav/app-store-screenshots",
+      "license": "MIT",
+      "summary": "Make App Store and Google Play screenshots from real app captures.",
+      "group": "Workflow"
     }
   }
 }
