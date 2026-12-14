@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmoothUI | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Add smoothly animated components to a React and Tailwind project."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/smoothui/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SmoothUI | NYshift">
+<meta property="og:description" content="Add smoothly animated components to a React and Tailwind project.">
+<meta property="og:url" content="https://nyshift.com/skills/smoothui/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SmoothUI | NYshift. Add smoothly animated components to a React and Tailwind project.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SmoothUI | NYshift">
+<meta name="twitter:description" content="Add smoothly animated components to a React and Tailwind project.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="SmoothUI | NYshift. Add smoothly animated components to a React and Tailwind project.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Platform">Platform</a><span aria-hidden="true">/</span><span>SmoothUI</span></nav><div class="detail-heading"><p class="eyebrow">PLATFORM <span>/ 54</span></p><h1>SmoothUI<span>.</span></h1><p>Add smoothly animated components to a React and Tailwind project.</p><div class="detail-byline"><a href="https://github.com/educlopez/smoothui">By educlopez <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="smoothui">SmoothUI</h2>
+<p>Animated React components built with React, Tailwind CSS, shadcn/ui and Motion. TypeScript, dark mode, and a shadcn-compatible registry.</p>
+<ul>
+<li>Repo: <a href="https://github.com/educlopez/smoothui">https://github.com/educlopez/smoothui</a></li>
+<li>Site: <a href="https://smoothui.dev/">https://smoothui.dev</a></li>
+<li>License: MIT</li>
+<li>Checked 2026-12-14: about 1.1K stars, last commit 2026-12-14</li>
+<li>Source post item 2: &quot;SmoothUI: buttery smooth components on React, Tailwind and Motion.&quot;</li>
+</ul>
+<h3 id="when-to-use-it">When to use it</h3>
+<ul>
+<li>Micro-interactions and animated controls: FloatInput, RichPopover, ButtonCopy, DotMorphButton, ClipCornersButton.</li>
+<li>Showcase layouts: ScrollableCardStack, ExpandableCards, AppDownloadStack.</li>
+<li>Text and cursor effects: ScrambleHover, WaveText, TypewriterText, CursorFollow. Decorative: SiriOrb, FluidMorph, MatrixCard, DynamicIsland.</li>
+</ul>
+<h3 id="how-to-install-from-the-readme">How to install (from the README)</h3>
+<pre><code class="language-bash"># SmoothUI CLI (recommended)
+npx smoothui-cli add siri-orb
+npx smoothui-cli add siri-orb rich-popover float-input
+npx smoothui-cli list
+
+# Or shadcn CLI (official shadcn registry, @smoothui namespace)
+npx shadcn@latest add @smoothui/siri-orb
+</code></pre>
+<p>Usage:</p>
+<pre><code class="language-tsx">import { SiriOrb } from &quot;@/components/smoothui/ui/SiriOrb&quot;;
+export default function App() {
+  return &lt;SiriOrb size=&quot;200px&quot; /&gt;;
+}
+</code></pre>
+<p>Manual: pnpm add motion tailwindcss lucide-react clsx tailwind-merge, copy the component files, and add cn (clsx + tailwind-merge).</p>
+<p>MCP (for agents): add to components.json</p>
+<pre><code class="language-json">{ &quot;registries&quot;: { &quot;@smoothui&quot;: &quot;https://smoothui.dev/r/{name}.json&quot; } }
+</code></pre>
+<p>then npx shadcn@latest mcp init --client claude (or cursor / vscode).</p>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>Imports use @/components/smoothui/ui/...; make sure the @/* alias exists in tsconfig.json.</li>
+<li>A 401 &quot;not authorized&quot; usually means a Vercel preview registry URL; use <a href="https://smoothui.dev/r/%7Bname%7D.json">https://smoothui.dev/r/{name}.json</a>.</li>
+<li>Installed files land in components/smoothui/ui/, plus lib/utils/cn.ts if needed.</li>
+</ul>
+<h3 id="example-prompt">Example prompt</h3>
+<blockquote>
+<p>Build a settings popover and a floating-label input for this React app using SmoothUI (npx shadcn@latest add @smoothui/rich-popover @smoothui/float-input). Match our tokens, keep keyboard focus states visible, and respect reduced motion.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for SmoothUI">npx skills add kevingsp/kevingsp.github.io --skill smoothui</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill smoothui" aria-label="Copy install command for SmoothUI"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/smoothui.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/educlopez/smoothui">educlopez</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/educlopez/smoothui">MIT <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/smoothui">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/educlopez/smoothui">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/smoothui.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/smoothui.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><a href="/skills/sketchbook/"><span>← Previous</span><strong>Sketchbook</strong></a><a href="/skills/ask-sonner/"><span>Next →</span><strong>Sonner toasts</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

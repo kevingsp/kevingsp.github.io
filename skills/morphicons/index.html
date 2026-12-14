@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Morphicons | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Morph one icon into another with spring physics."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/morphicons/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Morphicons | NYshift">
+<meta property="og:description" content="Morph one icon into another with spring physics.">
+<meta property="og:url" content="https://nyshift.com/skills/morphicons/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Morphicons | NYshift. Morph one icon into another with spring physics.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Morphicons | NYshift">
+<meta name="twitter:description" content="Morph one icon into another with spring physics.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="Morphicons | NYshift. Morph one icon into another with spring physics.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Motion">Motion</a><span aria-hidden="true">/</span><span>Morphicons</span></nav><div class="detail-heading"><p class="eyebrow">MOTION <span>/ 37</span></p><h1>Morphicons<span>.</span></h1><p>Morph one icon into another with spring physics.</p><div class="detail-byline"><a href="https://github.com/guillermolg00/morphicons">By guillermolg00 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="morphicons">Morphicons</h2>
+<p>Any icon morphs into any other, stroked or filled, with spring physics. Works with Lucide, Tabler, Heroicons, Material Symbols, Phosphor or your own paths. Zero runtime dependencies.</p>
+<ul>
+<li>Repo: <a href="https://github.com/guillermolg00/morphicons">https://github.com/guillermolg00/morphicons</a></li>
+<li>Playground: <a href="https://morphicons.com/">https://morphicons.com</a></li>
+<li>License: MIT</li>
+<li>Checked 2026-12-14: about 3.3K stars, last commit 2026-10-24</li>
+<li>Source post item 14. The video label read &quot;a-n-d-r-e-v / Morphicons&quot;; the real repo is guillermolg00/morphicons.</li>
+</ul>
+<h3 id="install-from-the-readme">Install (from the README)</h3>
+<pre><code class="language-bash">npm install morphicons
+</code></pre>
+<pre><code class="language-tsx">import { MorphIcon } from &quot;morphicons/react&quot;;
+import { Menu, X } from &quot;lucide&quot;; // icon data, not components
+</code></pre>
+<p>Icons are data: an IconNode (Lucide&#39;s format) or a d string. For Lucide, import from lucide, not lucide-react.</p>
+<p>Entry points: morphicons/react, vue, svelte, react-native (MorphIcon); morphicons/astro and element (&lt;morph-icon&gt; for plain HTML); morphicons/dom (createMorph(), no framework); morphicons/adapters (svgToIcon, maskTarget, canvasTarget); morphicons (pure core).</p>
+<h3 id="options-from-the-readme">Options (from the README)</h3>
+<p>Three modes: change the icon prop and it animates; drive progress yourself with from/to/progress; or ref.current.morphTo(X) / set(X) to jump.</p>
+<ul>
+<li>size, color, strokeWidth, absoluteStrokeWidth: as in lucide-react.</li>
+<li>spring: &quot;snappy&quot; (default), &quot;smooth&quot;, &quot;bouncy&quot; or { stiffness, damping }.</li>
+<li>reducedMotion: &quot;never&quot; (default), &quot;user&quot; (follow the OS) or &quot;always&quot;.</li>
+<li>label: accessible name; without it the icon is aria-hidden.</li>
+</ul>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>reducedMotion defaults to &quot;never&quot;; set &quot;user&quot; so OS reduced-motion settings are respected.</li>
+<li>Filled-icon morphing loads extra code (5.4 KB gzip) on first use; preloadRegion() can fetch it early.</li>
+<li>Any set on a 24x24 grid works as is; for other grids use fitIcon(icon, 32) or svgToIcon, which reads the viewBox.</li>
+<li>Icon buttons still need an accessible name (label or aria-label on the button).</li>
+</ul>
+<h3 id="example-prompt">Example prompt</h3>
+<blockquote>
+<p>Replace the mobile menu button icon in this React header with MorphIcon from morphicons/react, morphing between Lucide&#39;s Menu and X, spring &quot;smooth&quot;, reducedMotion &quot;user&quot;. Keep the button&#39;s aria-label in sync with open/closed state.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for Morphicons">npx skills add kevingsp/kevingsp.github.io --skill morphicons</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill morphicons" aria-label="Copy install command for Morphicons"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/morphicons.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/guillermolg00/morphicons">guillermolg00</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/guillermolg00/morphicons">MIT <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/morphicons">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/guillermolg00/morphicons">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/morphicons.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/morphicons.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><a href="/skills/mona-sans/"><span>← Previous</span><strong>Mona Sans</strong></a><a href="/skills/motion/"><span>Next →</span><strong>Motion</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

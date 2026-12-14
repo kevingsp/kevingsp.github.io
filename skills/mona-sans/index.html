@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mona Sans | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Set headlines and interface text in GitHub’s variable sans."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/mona-sans/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Mona Sans | NYshift">
+<meta property="og:description" content="Set headlines and interface text in GitHub’s variable sans.">
+<meta property="og:url" content="https://nyshift.com/skills/mona-sans/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mona Sans | NYshift. Set headlines and interface text in GitHub’s variable sans.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mona Sans | NYshift">
+<meta name="twitter:description" content="Set headlines and interface text in GitHub’s variable sans.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="Mona Sans | NYshift. Set headlines and interface text in GitHub’s variable sans.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Design">Design</a><span aria-hidden="true">/</span><span>Mona Sans</span></nav><div class="detail-heading"><p class="eyebrow">DESIGN <span>/ 36</span></p><h1>Mona Sans<span>.</span></h1><p>Set headlines and interface text in GitHub’s variable sans.</p><div class="detail-byline"><a href="https://github.com/github/mona-sans">By GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="mona-sans">Mona Sans</h2>
+<p>A strong, versatile variable typeface from GitHub, designed with Degarism and inspired by industrial-era grotesques. Works across product, web and print. Its companion is Hubot Sans.</p>
+<ul>
+<li>Repo: <a href="https://github.com/github/mona-sans">https://github.com/github/mona-sans</a></li>
+<li>Download: <a href="https://github.com/github/mona-sans/releases/latest">https://github.com/github/mona-sans/releases/latest</a></li>
+<li>License: SIL Open Font License 1.1</li>
+<li>Checked 2026-12-14: about 4.2K stars, last commit 2026-09-29</li>
+</ul>
+<h3 id="axes">Axes</h3>
+<ul>
+<li>Weight (wght) 200-900, width (wdth) 75 (Condensed) to 125 (Expanded), italic (ital) 0/1, optical size (opsz) 1-100 (1-20 for body text, 21-100 for display).</li>
+<li>Also monospace styles. Ten stylistic sets (ss01-ss10) and seven ligatures.</li>
+</ul>
+<h3 id="web-usage-from-the-readme">Web usage (from the README)</h3>
+<p>Use MonaSansVF[wdth,wght,opsz,ital] to access the whole design space:</p>
+<pre><code class="language-css">@font-face {
+  font-family: &#39;Mona Sans VF&#39;;
+  src:
+    url(&#39;MonaSansVF[wdth,wght,opsz,ital].woff2&#39;) format(&#39;woff2 supports variations&#39;),
+    url(&#39;MonaSansVF[wdth,wght,opsz,ital].woff2&#39;) format(&#39;woff2-variations&#39;);
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-optical-sizing: auto;
+}
+html {
+  font-family: &#39;Mona Sans VF&#39;;
+}
+</code></pre>
+<pre><code class="language-css">.heading {
+  font-variation-settings: &quot;wght&quot; 700, &quot;wdth&quot; 125, &quot;opsz&quot; 72; /* Bold, Expanded, Display size */
+}
+.body-text {
+  font-variation-settings: &quot;wght&quot; 400, &quot;wdth&quot; 100, &quot;opsz&quot; 12; /* Regular, Normal width, Text size */
+}
+</code></pre>
+<p>Stylistic sets:</p>
+<pre><code class="language-css">html {
+  font-family: &#39;Mona Sans VF&#39;;
+  font-feature-settings: &quot;ss01&quot; on, &quot;ss03&quot; on, &quot;ss05&quot; on;
+}
+</code></pre>
+<p>Preload to reduce layout shift:</p>
+<pre><code class="language-html">&lt;link rel=&quot;preload&quot; href=&quot;MonaSansVF[wdth,wght,opsz,ital].woff2&quot; as=&quot;font&quot; type=&quot;font/woff2&quot; crossorigin&gt;
+</code></pre>
+<p>Files live in the repo under fonts/webfonts/variable/ (subsets exist, e.g. MonaSansVF[opsz,wght].woff2, if you don&#39;t need every axis).</p>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>If you only need weight and optical size, a subset variable file is smaller than the full four-axis file.</li>
+<li>OFL: fine for commercial and web use; don&#39;t sell the font itself, and keep the license if you redistribute it.</li>
+</ul>
+<h3 id="example-prompt">Example prompt</h3>
+<blockquote>
+<p>Set this landing page in Mona Sans: display headings at wght 700, wdth 125, opsz 72, body at wght 400, opsz 12, with optical sizing auto. Self-host the WOFF2 and preload it.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for Mona Sans">npx skills add kevingsp/kevingsp.github.io --skill mona-sans</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill mona-sans" aria-label="Copy install command for Mona Sans"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/mona-sans.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/github/mona-sans">GitHub</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/github/mona-sans">OFL-1.1 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/mona-sans">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/github/mona-sans">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/mona-sans.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/mona-sans.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><a href="/skills/mobile-native/"><span>← Previous</span><strong>Mobile native</strong></a><a href="/skills/morphicons/"><span>Next →</span><strong>Morphicons</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

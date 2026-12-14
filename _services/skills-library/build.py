@@ -7,6 +7,8 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'skills'
 UPSTREAM = json.loads((ROOT / '.agents/upstream.json').read_text())
 PIN = UPSTREAM['commit']
+REFERENCES = json.loads((ROOT / '.agents/references.json').read_text())
+REFS = REFERENCES['skills']
 EMIL = set('animate animate-expo animation-performance animation-vocabulary apple-design ask-sonner break-ui emil-design-eng find-animation-opportunities improve-animations mobile-native pick-ui-library remove-animations review-animations write-swift'.split())
 SPECIAL = {
  'stageshow': ('Benji Taylor', 'benji', 'https://github.com/benjitaylor/skills'),
@@ -80,21 +82,24 @@ for folder in sorted((ROOT/'.agents/skills').iterdir()):
  if slug in SPECIAL:author,key,origin=SPECIAL[slug]
  elif slug in EMIL:author,key,origin='Emil Kowalski','emil','https://github.com/emilkowalski/skills'
  else:author,key,origin='Raphael Salaja','raphael','https://github.com/raphaelsalaja/skills'
- category=next(k for k,v in CATEGORIES.items() if slug in v.split())
+ ref=REFS.get(slug)
+ if ref:author,key,origin=ref['author'],ref['authorKey'],ref['repoUrl'];category=ref['category']
+ else:category=next(k for k,v in CATEGORIES.items() if slug in v.split())
+ assert category in CATEGORIES,slug
  (OUT/'raw'/f'{slug}.txt').write_bytes(raw)
  licenses=sorted(x for x in folder.iterdir() if x.is_file() and ('license' in x.name.lower() or 'licence' in x.name.lower()))
  license_url=None
  if licenses:
   (OUT/'licenses'/f'{slug}.txt').write_bytes(licenses[0].read_bytes());license_url=f'/skills/licenses/{slug}.txt'
  files=[x for x in folder.rglob('*') if x.is_file()]
- entries.append(dict(id=slug,name=meta['name'],title=TITLES.get(slug,slug.replace('-',' ').capitalize()),description=meta['description'],summary=SHORT[slug],category=category,author=author,authorKey=key,originUrl=origin,sourceUrl=f'https://github.com/Playful-Design/router/blob/{PIN}/skills/{slug}/SKILL.md',githubUrl=f'https://github.com/kevingsp/kevingsp.github.io/blob/master/.agents/skills/{slug}/SKILL.md',filesUrl=f'https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/{slug}',rawUrl=f'https://nyshift.com/skills/raw/{slug}.txt',path=f'/skills/{slug}/',licenseUrl=license_url,fileCount=len(files),bytes=sum(x.stat().st_size for x in files),sha256=hashlib.sha256(raw).hexdigest(),manual=bool(meta.get('disable-model-invocation',False)),install=f'npx skills add kevingsp/kevingsp.github.io --skill {slug}',body=parts[2].strip()))
-assert len(entries)==44 and {x['id'] for x in entries}==set(UPSTREAM['skills'])
+ entries.append(dict(id=slug,name=meta['name'],title=ref['title'] if ref else TITLES.get(slug,slug.replace('-',' ').capitalize()),description=meta['description'],summary=ref['summary'] if ref else SHORT[slug],category=category,author=author,authorKey=key,originUrl=origin,reference=bool(ref),licenseName=ref['license'] if ref else None,sourceUrl=ref['repoUrl'] if ref else f'https://github.com/Playful-Design/router/blob/{PIN}/skills/{slug}/SKILL.md',githubUrl=f'https://github.com/kevingsp/kevingsp.github.io/blob/master/.agents/skills/{slug}/SKILL.md',filesUrl=f'https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/{slug}',rawUrl=f'https://nyshift.com/skills/raw/{slug}.txt',path=f'/skills/{slug}/',licenseUrl=license_url,fileCount=len(files),bytes=sum(x.stat().st_size for x in files),sha256=hashlib.sha256(raw).hexdigest(),manual=bool(meta.get('disable-model-invocation',False)),install=f'npx skills add kevingsp/kevingsp.github.io --skill {slug}',body=parts[2].strip()))
+assert len(entries)==len(UPSTREAM['skills'])+len(REFS)==64 and {x['id'] for x in entries}==set(UPSTREAM['skills'])|set(REFS)
 archive=OUT/'downloads'/f'nyshift-design-skills-{PIN[:7]}.zip'
 archive_files=sorted(x for x in (ROOT/'.agents').rglob('*') if x.is_file())
 with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
  for p in archive_files:
   info=zipfile.ZipInfo(p.relative_to(ROOT).as_posix(),date_time=(2026,11,5,0,0,0));info.create_system=3;info.external_attr=p.stat().st_mode<<16;info.compress_type=zipfile.ZIP_DEFLATED
   z.writestr(info,p.read_bytes())
-metadata=dict(version=1,count=len(entries),source=UPSTREAM['source'],commit=PIN,download=f'/skills/downloads/{archive.name}',archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),archiveFiles=len(archive_files),categories=list(CATEGORIES),skills=entries)
+metadata=dict(version=1,count=len(entries),source=UPSTREAM['source'],commit=PIN,download=f'/skills/downloads/{archive.name}',archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),archiveFiles=len(archive_files),categories=list(CATEGORIES),references=dict(count=len(REFS),list=REFERENCES['list'],listUrl=REFERENCES['listUrl'],added=REFERENCES['added']),skills=entries)
 (Path(__file__).parent/'export.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
 print(f'Exported {len(entries)} skills and {len(archive_files)} original files; ZIP {archive.stat().st_size:,} bytes.')

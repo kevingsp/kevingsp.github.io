@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CozyClay | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Block a scene and plan camera moves before you generate video."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/cozyclay/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="CozyClay | NYshift">
+<meta property="og:description" content="Block a scene and plan camera moves before you generate video.">
+<meta property="og:url" content="https://nyshift.com/skills/cozyclay/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CozyClay | NYshift. Block a scene and plan camera moves before you generate video.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CozyClay | NYshift">
+<meta name="twitter:description" content="Block a scene and plan camera moves before you generate video.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="CozyClay | NYshift. Block a scene and plan camera moves before you generate video.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Motion">Motion</a><span aria-hidden="true">/</span><span>CozyClay</span></nav><div class="detail-heading"><p class="eyebrow">MOTION <span>/ 18</span></p><h1>CozyClay<span>.</span></h1><p>Block a scene and plan camera moves before you generate video.</p><div class="detail-byline"><a href="https://github.com/HaD0Yun/CozyClay">By HaD0Yun <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="cozyclay">CozyClay</h2>
+<p>Open-source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.</p>
+<ul>
+<li>Repo: <a href="https://github.com/HaD0Yun/CozyClay">https://github.com/HaD0Yun/CozyClay</a></li>
+<li>Site: <a href="https://cozyclay.org/">https://cozyclay.org</a></li>
+<li>License: AGPL-3.0-or-later (modified versions offered over a network must offer their source)</li>
+<li>Checked 2026-12-14: about 1.9K stars, last commit 2026-12-14</li>
+<li>Source post item 16 (&quot;CozyClay: block scenes, pose characters and plan camera moves in the browser&quot;). The video thumbnail read &quot;Cursor for Design&quot;; the post&#39;s link is CozyClay.</li>
+</ul>
+<h3 id="workflow-from-the-readme">Workflow (from the README)</h3>
+<ol>
+<li>Stage: build the place and cast (buildings, props, lights, cube-figure actors), by hand or by telling the agent.</li>
+<li>Move: describe what happens; the agent turns it into motion and checks feet stay planted and hands stay on what they hold.</li>
+<li>Shoot: add shots on the timeline, lay a camera rail or follow an actor, frame through the lens.</li>
+<li>Export: File &gt; Export gives an AI video reference (mosaic-and-blur reference video + prompt with each shot&#39;s action, in one zip), a depth video, or an mp4 of the timeline.</li>
+</ol>
+<h3 id="install-run-from-the-readme">Install / run (from the README)</h3>
+<pre><code class="language-bash">npx cozyclay
+</code></pre>
+<p>Needs Node.js 22.19 or newer and a Chromium browser; no GPU required. Studio opens at <a href="http://127.0.0.1:5180/app/">http://127.0.0.1:5180/app/</a>. Desktop installers exist for macOS and Windows.</p>
+<p>Agent control:</p>
+<ul>
+<li>MCP server: npx -y cozyclay mcp (Claude Desktop, Claude Code, Cursor or any MCP client)</li>
+</ul>
+<pre><code class="language-json">{ &quot;mcpServers&quot;: { &quot;cozyclay&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;cozyclay&quot;, &quot;mcp&quot;] } } }
+</code></pre>
+<ul>
+<li>Terminal: cclay live status --wait (JSON in and out)</li>
+</ul>
+<h3 id="this-repo-ships-agent-skills">This repo ships agent skills</h3>
+<p>plugins/cozyclay/skills/cozyclay-previs/SKILL.md and plugins/cozyclay/skills/cozyclay-mcp/SKILL.md, via the plugin marketplace in .agents/plugins/ or Claude Code/Codex manifests (for example /plugin install cozyclay --marketplace HaD0Yun/CozyClay). Agent setup notes: INSTALL_FOR_AGENTS.md.</p>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>Runs locally in the browser; it is a previs tool, not a UI component library.</li>
+<li>AGPL: fine to use; redistributing or hosting modified versions carries source-sharing obligations.</li>
+<li>Anonymous telemetry can be turned off with cclay telemetry off.</li>
+</ul>
+<h3 id="example-prompt">Example prompt</h3>
+<blockquote>
+<p>Start CozyClay (npx cozyclay) and use its previs skill to block a 10-second shot: a character walks across a bridge at dusk, camera dollying alongside, one cut to a close shot. Export the AI video reference zip and show me the storyboard sheet.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for CozyClay">npx skills add kevingsp/kevingsp.github.io --skill cozyclay</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill cozyclay" aria-label="Copy install command for CozyClay"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/cozyclay.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/HaD0Yun/CozyClay">HaD0Yun</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/HaD0Yun/CozyClay">AGPL-3.0-or-later <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/cozyclay">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/HaD0Yun/CozyClay">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/cozyclay.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/cozyclay.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><a href="/skills/copy/"><span>← Previous</span><strong>Copy</strong></a><a href="/skills/deconstruct/"><span>Next →</span><strong>Deconstruct</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

@@ -9,3 +9,7 @@ Use `$playful-design-router` to choose a workflow, or mention a specific skill. 
 The user's MapleStory material direction and this project's established conventions take precedence over generic styling defaults. Installing the collection does not change the website.
 
 Sources and licenses: https://github.com/Playful-Design/router . Original author attributions and all license files supplied by the upstream collection are retained.
+
+## Reference cards
+
+Twenty reference skills from @0xclayo's list of design repos (https://x.com/0xclayo/status/2132240846791774615) sit beside the collection in `.agents/skills/`. Each is a short SKILL.md that points to an upstream GitHub repo; the repos keep their own licenses, listed with each card's group and author in `references.json`. Several carry stricter terms: Canvas UI (MIT + Commons Clause), CozyClay (AGPL-3.0-or-later), Superdesign (AGPL-3.0 with commercial-only files) and Figma to Code (GPL-3.0). The list's `animate` card is installed as `animate-video`, because Emil Kowalski's `animate` already uses that name. Seven cards had their description wrapped in quotes so the frontmatter parses as YAML; the wording is unchanged.

@@ -48,9 +48,9 @@
       "url": "/skills/",
       "file": "skills/index.html",
       "title": "Skills | NYshift",
-      "description": "44 design skills to read, download, or install. Browse the collection, copy an install command, and keep the original files and references.",
+      "description": "64 design skills to read, download, or install. Browse the collection, copy an install command, and keep the original files and references.",
       "heading": "The skills shelf.",
-      "summary": "44 design workflows.\nReady when you are.",
+      "summary": "64 design skills.\nReady when you are.",
       "label": "READ · INSTALL · KEEP",
       "kind": "skills",
       "image": "/assets/social/skills-v1.png"
@@ -65,6 +65,19 @@
       "label": "EXPLORE THE LAB",
       "kind": "home",
       "image": "/assets/social/home-v1.png"
+    },
+    {
+      "url": "/skills/3dviz-pro-max/",
+      "file": "skills/3dviz-pro-max/index.html",
+      "title": "3dviz Pro Max | NYshift",
+      "description": "Turn an idea into an explorable Three.js or Blender scene.",
+      "heading": "3dviz Pro Max",
+      "summary": "Turn an idea into an explorable Three.js or Blender scene.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "viettranx",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/alignment/",
@@ -106,6 +119,19 @@
       "image": "/assets/social/skill-animate-expo-v1.png"
     },
     {
+      "url": "/skills/animate-video/",
+      "file": "skills/animate-video/index.html",
+      "title": "Animate video | NYshift",
+      "description": "Make a short animated video in code, cut to your music.",
+      "heading": "Animate video",
+      "summary": "Make a short animated video in code, cut to your music.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "cth9191",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/animation-performance/",
       "file": "skills/animation-performance/index.html",
       "title": "Animation performance | NYshift",
@@ -130,6 +156,19 @@
       "category": "Motion",
       "author": "Emil Kowalski",
       "image": "/assets/social/skill-animation-vocabulary-v1.png"
+    },
+    {
+      "url": "/skills/app-store-screenshots/",
+      "file": "skills/app-store-screenshots/index.html",
+      "title": "App Store screenshots | NYshift",
+      "description": "Make App Store and Google Play screenshots from real app captures.",
+      "heading": "App Store screenshots",
+      "summary": "Make App Store and Google Play screenshots from real app captures.",
+      "label": "PLATFORM / REFERENCE",
+      "kind": "skill",
+      "category": "Platform",
+      "author": "ParthJadhav",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/apple-design/",
@@ -223,6 +262,19 @@
       "image": "/assets/social/skill-break-ui-v1.png"
     },
     {
+      "url": "/skills/canvas-ui/",
+      "file": "skills/canvas-ui/index.html",
+      "title": "Canvas UI | NYshift",
+      "description": "Run WebGL effects over real HTML, or render a logo in 3D.",
+      "heading": "Canvas UI",
+      "summary": "Run WebGL effects over real HTML, or render a logo in 3D.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "DavidHDev",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/color/",
       "file": "skills/color/index.html",
       "title": "Color | NYshift",
@@ -247,6 +299,19 @@
       "category": "Workflow",
       "author": "Raphael Salaja",
       "image": "/assets/social/skill-copy-v1.png"
+    },
+    {
+      "url": "/skills/cozyclay/",
+      "file": "skills/cozyclay/index.html",
+      "title": "CozyClay | NYshift",
+      "description": "Block a scene and plan camera moves before you generate video.",
+      "heading": "CozyClay",
+      "summary": "Block a scene and plan camera moves before you generate video.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "HaD0Yun",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/deconstruct/",
@@ -275,6 +340,19 @@
       "image": "/assets/social/skill-defaults-v1.png"
     },
     {
+      "url": "/skills/departure-mono/",
+      "file": "skills/departure-mono/index.html",
+      "title": "Departure Mono | NYshift",
+      "description": "Add a pixel monospace accent with a lo-fi, techy feel.",
+      "heading": "Departure Mono",
+      "summary": "Add a pixel monospace accent with a lo-fi, techy feel.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "rektdeckard",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/emil-design-eng/",
       "file": "skills/emil-design-eng/index.html",
       "title": "Design engineering | NYshift",
@@ -288,6 +366,19 @@
       "image": "/assets/social/skill-emil-design-eng-v1.png"
     },
     {
+      "url": "/skills/figma-to-code/",
+      "file": "skills/figma-to-code/index.html",
+      "title": "Figma to Code | NYshift",
+      "description": "Turn a Figma frame into starter code for web or mobile.",
+      "heading": "Figma to Code",
+      "summary": "Turn a Figma frame into starter code for web or mobile.",
+      "label": "WORKFLOW / REFERENCE",
+      "kind": "skill",
+      "category": "Workflow",
+      "author": "bernaferrari",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/find-animation-opportunities/",
       "file": "skills/find-animation-opportunities/index.html",
       "title": "Find animation opportunities | NYshift",
@@ -299,6 +390,32 @@
       "category": "Motion",
       "author": "Emil Kowalski",
       "image": "/assets/social/skill-find-animation-opportunities-v1.png"
+    },
+    {
+      "url": "/skills/flexoki/",
+      "file": "skills/flexoki/index.html",
+      "title": "Flexoki | NYshift",
+      "description": "Use a warm, ink-on-paper color scheme for reading and code.",
+      "heading": "Flexoki",
+      "summary": "Use a warm, ink-on-paper color scheme for reading and code.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "kepano",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/fluent-emoji/",
+      "file": "skills/fluent-emoji/index.html",
+      "title": "Fluent Emoji | NYshift",
+      "description": "Use Microsoft’s 3D and flat emoji as friendly illustrations.",
+      "heading": "Fluent Emoji",
+      "summary": "Use Microsoft’s 3D and flat emoji as friendly illustrations.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "Microsoft",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/frames/",
@@ -379,6 +496,19 @@
       "image": "/assets/social/skill-lab-v1.png"
     },
     {
+      "url": "/skills/maple-mono/",
+      "file": "skills/maple-mono/index.html",
+      "title": "Maple Mono | NYshift",
+      "description": "Use a rounded monospace font with ligatures for code and labels.",
+      "heading": "Maple Mono",
+      "summary": "Use a rounded monospace font with ligatures for code and labels.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "subframe7536",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/match/",
       "file": "skills/match/index.html",
       "title": "Match | NYshift",
@@ -405,6 +535,32 @@
       "image": "/assets/social/skill-mobile-native-v1.png"
     },
     {
+      "url": "/skills/mona-sans/",
+      "file": "skills/mona-sans/index.html",
+      "title": "Mona Sans | NYshift",
+      "description": "Set headlines and interface text in GitHub’s variable sans.",
+      "heading": "Mona Sans",
+      "summary": "Set headlines and interface text in GitHub’s variable sans.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "GitHub",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/morphicons/",
+      "file": "skills/morphicons/index.html",
+      "title": "Morphicons | NYshift",
+      "description": "Morph one icon into another with spring physics.",
+      "heading": "Morphicons",
+      "summary": "Morph one icon into another with spring physics.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "guillermolg00",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/motion/",
       "file": "skills/motion/index.html",
       "title": "Motion | NYshift",
@@ -416,6 +572,32 @@
       "category": "Motion",
       "author": "Raphael Salaja",
       "image": "/assets/social/skill-motion-v1.png"
+    },
+    {
+      "url": "/skills/motion-skills/",
+      "file": "skills/motion-skills/index.html",
+      "title": "Motion skills | NYshift",
+      "description": "Make motion graphics and code-built videos that don’t feel stiff.",
+      "heading": "Motion skills",
+      "summary": "Make motion graphics and code-built videos that don’t feel stiff.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "iart-ai",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/pattern-craft/",
+      "file": "skills/pattern-craft/index.html",
+      "title": "Pattern Craft | NYshift",
+      "description": "Drop in a subtle CSS background pattern or gradient.",
+      "heading": "Pattern Craft",
+      "summary": "Drop in a subtle CSS background pattern or gradient.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "megh-bari",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/pick-ui-library/",
@@ -548,6 +730,19 @@
       "image": "/assets/social/skill-scope-v1.png"
     },
     {
+      "url": "/skills/scroll-craft/",
+      "file": "skills/scroll-craft/index.html",
+      "title": "Scroll Craft | NYshift",
+      "description": "Build a premium scroll-driven landing page to a strict standard.",
+      "heading": "Scroll Craft",
+      "summary": "Build a premium scroll-driven landing page to a strict standard.",
+      "label": "MOTION / REFERENCE",
+      "kind": "skill",
+      "category": "Motion",
+      "author": "nateherkai",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/ship/",
       "file": "skills/ship/index.html",
       "title": "Ship | NYshift",
@@ -574,6 +769,32 @@
       "image": "/assets/social/skill-sketchbook-v1.png"
     },
     {
+      "url": "/skills/smoothui/",
+      "file": "skills/smoothui/index.html",
+      "title": "SmoothUI | NYshift",
+      "description": "Add smoothly animated components to a React and Tailwind project.",
+      "heading": "SmoothUI",
+      "summary": "Add smoothly animated components to a React and Tailwind project.",
+      "label": "PLATFORM / REFERENCE",
+      "kind": "skill",
+      "category": "Platform",
+      "author": "educlopez",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/spectral-js/",
+      "file": "skills/spectral-js/index.html",
+      "title": "Spectral.js | NYshift",
+      "description": "Mix colors like real paint for palettes and gradients.",
+      "heading": "Spectral.js",
+      "summary": "Mix colors like real paint for palettes and gradients.",
+      "label": "DESIGN / REFERENCE",
+      "kind": "skill",
+      "category": "Design",
+      "author": "rvanwijnen",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/stageshow/",
       "file": "skills/stageshow/index.html",
       "title": "Stageshow | NYshift",
@@ -585,6 +806,45 @@
       "category": "Motion",
       "author": "Benji Taylor",
       "image": "/assets/social/skill-stageshow-v1.png"
+    },
+    {
+      "url": "/skills/superdesign/",
+      "file": "skills/superdesign/index.html",
+      "title": "Superdesign | NYshift",
+      "description": "Explore several interface mockup directions on a canvas in your editor.",
+      "heading": "Superdesign",
+      "summary": "Explore several interface mockup directions on a canvas in your editor.",
+      "label": "WORKFLOW / REFERENCE",
+      "kind": "skill",
+      "category": "Workflow",
+      "author": "Superdesign",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/threeui/",
+      "file": "skills/threeui/index.html",
+      "title": "ThreeUI | NYshift",
+      "description": "Add a live, interactive Three.js component to a React page.",
+      "heading": "ThreeUI",
+      "summary": "Add a live, interactive Three.js component to a React page.",
+      "label": "PLATFORM / REFERENCE",
+      "kind": "skill",
+      "category": "Platform",
+      "author": "MengTo",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
+      "url": "/skills/ui-layouts/",
+      "file": "skills/ui-layouts/index.html",
+      "title": "UI Layouts | NYshift",
+      "description": "Start a React page from animated layouts, sections, and blocks.",
+      "heading": "UI Layouts",
+      "summary": "Start a React page from animated layouts, sections, and blocks.",
+      "label": "PLATFORM / REFERENCE",
+      "kind": "skill",
+      "category": "Platform",
+      "author": "UI Layouts",
+      "image": "/assets/social/skills-v1.png"
     },
     {
       "url": "/skills/verify/",
@@ -698,14 +958,16 @@
       "image": "/assets/social/maplediff-v1.png"
     },
     {
-      "url": "/skills/",
-      "file": "skills/index.html",
-      "title": "Skills | NYshift",
-      "description": "44 design skills to read, download, or install. Browse the collection, copy an install command, and keep the original files and references.",
-      "heading": "The skills shelf.",
-      "summary": "44 design workflows.\nReady when you are.",
-      "label": "READ · INSTALL · KEEP",
-      "kind": "skills",
+      "url": "/skills/ui-layouts/",
+      "file": "skills/ui-layouts/index.html",
+      "title": "UI Layouts | NYshift",
+      "description": "Start a React page from animated layouts, sections, and blocks.",
+      "heading": "UI Layouts",
+      "summary": "Start a React page from animated layouts, sections, and blocks.",
+      "label": "PLATFORM / REFERENCE",
+      "kind": "skill",
+      "category": "Platform",
+      "author": "UI Layouts",
       "image": "/assets/social/skills-v1.png"
     },
     {

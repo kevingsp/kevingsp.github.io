@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3dviz Pro Max | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Turn an idea into an explorable Three.js or Blender scene."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/3dviz-pro-max/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="3dviz Pro Max | NYshift">
+<meta property="og:description" content="Turn an idea into an explorable Three.js or Blender scene.">
+<meta property="og:url" content="https://nyshift.com/skills/3dviz-pro-max/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3dviz Pro Max | NYshift. Turn an idea into an explorable Three.js or Blender scene.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3dviz Pro Max | NYshift">
+<meta name="twitter:description" content="Turn an idea into an explorable Three.js or Blender scene.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="3dviz Pro Max | NYshift. Turn an idea into an explorable Three.js or Blender scene.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Design">Design</a><span aria-hidden="true">/</span><span>3dviz Pro Max</span></nav><div class="detail-heading"><p class="eyebrow">DESIGN <span>/ 01</span></p><h1>3dviz Pro Max<span>.</span></h1><p>Turn an idea into an explorable Three.js or Blender scene.</p><div class="detail-byline"><a href="https://github.com/viettranx/3dviz-pro-max">By viettranx <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="3dviz-pro-max">3dviz-pro-max</h2>
+<p>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, with recipes, knowledge records, kits and runnable studies.</p>
+<ul>
+<li>Repo: <a href="https://github.com/viettranx/3dviz-pro-max">https://github.com/viettranx/3dviz-pro-max</a></li>
+<li>Skill: skills/3dviz-pro-max/SKILL.md</li>
+<li>Site: <a href="https://3dviz.dev/">https://3dviz.dev</a></li>
+<li>License: MIT for the repo&#39;s own code, data and authored media; third-party anatomy meshes (BodyParts3D, CC BY-SA 2.1 Japan) and fonts (OFL) keep their own terms.</li>
+<li>Checked 2026-12-14: about 1.8K stars, last commit 2026-09-11</li>
+</ul>
+<h3 id="this-repo-is-already-an-agent-skill">This repo is already an agent skill</h3>
+<p>The canonical skill is the whole skills/3dviz-pro-max/ folder: a ten-step workflow (intent, object reasoning, grounding, construction routing, quality targets, first view, behavior, run-and-inspect, refinement, honest reporting), 223 recipes across 24 directions, 440 knowledge records, 22 kit blueprints, templates (Vite + Three.js scaffold, rigs), and scripts/capture.py to capture rendered frames for inspection.</p>
+<h3 id="install-from-the-readme">Install (from the README)</h3>
+<p>Copy the whole skills/3dviz-pro-max/ folder, never SKILL.md alone.</p>
+<p>Claude Code:</p>
+<pre><code class="language-sh">ln -s &quot;$(pwd)/skills/3dviz-pro-max&quot; ~/.claude/skills/3dviz-pro-max
+# or
+claude --plugin-dir /path/to/3dviz-pro-max
+</code></pre>
+<pre><code class="language-text">/plugin marketplace add viettranx/3dviz-pro-max
+/plugin install 3dviz-pro-max@3dviz-pro-max
+</code></pre>
+<p>(The README says the marketplace route is untested.)</p>
+<p>Codex: install the same folder in a skill location recognized by your Codex version, check it appears in the session&#39;s available skills, and name it explicitly in your first prompt.</p>
+<p>Optional capture: pip install playwright then playwright install chromium. Blender 4.2 LTS+ is recommended, not required.</p>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>Recipes are guidance; not every recipe has been rendered. The author&#39;s own before/after eval showed only a thin margin over baseline.</li>
+<li>Without Playwright capture, the agent must say no frame was observed.</li>
+<li>Examples: cd examples &amp;&amp; pnpm install &amp;&amp; pnpm dev.</li>
+</ul>
+<h3 id="example-prompt-from-the-readme">Example prompt (from the README)</h3>
+<blockquote>
+<p>Use 3dviz-pro-max to build a small fantasy village I can explore. Choose a distinctive art direction, add a few moving creatures, and inspect the result.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for 3dviz Pro Max">npx skills add kevingsp/kevingsp.github.io --skill 3dviz-pro-max</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill 3dviz-pro-max" aria-label="Copy install command for 3dviz Pro Max"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/3dviz-pro-max.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/viettranx/3dviz-pro-max">viettranx</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/viettranx/3dviz-pro-max">MIT <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/3dviz-pro-max">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/viettranx/3dviz-pro-max">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/3dviz-pro-max.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/3dviz-pro-max.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><span></span><a href="/skills/alignment/"><span>Next →</span><strong>Alignment</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

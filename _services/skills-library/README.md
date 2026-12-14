@@ -2,7 +2,7 @@
 
 Public route: https://nyshift.com/skills/
 
-This is a static catalog of the 44 skills already pinned under `.agents/skills`. It does not mirror the larger UI Skills registry. UI Skills (https://www.ui-skills.com/) informed the browsing concept; the page uses NYshift's dark, acid-green visual language and existing mark. The collection's authors, original descriptions, provided license files and pinned source links remain visible.
+This is a static catalog of the 64 skills under `.agents/skills`: 44 pinned from Playful Design Router, plus 20 reference cards from @0xclayo's list of design repos. Reference cards are described in `.agents/references.json` (title, purpose group, author, repo, license, summary); they show a Reference tag, can be filtered by kind, link to their upstream repo and license, and share the catalog's social image until per-skill cards are rendered. It does not mirror the larger UI Skills registry. UI Skills (https://www.ui-skills.com/) informed the browsing concept; the page uses NYshift's dark, acid-green visual language and existing mark. The collection's authors, original descriptions, provided license files and pinned source links remain visible.
 
 ## Build
 

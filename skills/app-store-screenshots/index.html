@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>App Store screenshots | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Make App Store and Google Play screenshots from real app captures."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/app-store-screenshots/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="App Store screenshots | NYshift">
+<meta property="og:description" content="Make App Store and Google Play screenshots from real app captures.">
+<meta property="og:url" content="https://nyshift.com/skills/app-store-screenshots/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="App Store screenshots | NYshift. Make App Store and Google Play screenshots from real app captures.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="App Store screenshots | NYshift">
+<meta name="twitter:description" content="Make App Store and Google Play screenshots from real app captures.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="App Store screenshots | NYshift. Make App Store and Google Play screenshots from real app captures.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/?category=Platform">Platform</a><span aria-hidden="true">/</span><span>App Store screenshots</span></nav><div class="detail-heading"><p class="eyebrow">PLATFORM <span>/ 08</span></p><h1>App Store screenshots<span>.</span></h1><p>Make App Store and Google Play screenshots from real app captures.</p><div class="detail-byline"><a href="https://github.com/ParthJadhav/app-store-screenshots">By ParthJadhav <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="app-store-screenshots">App Store Screenshots</h2>
+<p>An agent skill that scaffolds a production-ready Next.js editor for App Store and Google Play marketing screenshots: connected canvas, real device frames, inspector controls, persistent project state, and export bundles at store-ready sizes.</p>
+<ul>
+<li>Repo: <a href="https://github.com/ParthJadhav/app-store-screenshots">https://github.com/ParthJadhav/app-store-screenshots</a></li>
+<li>Skill: skills/app-store-screenshots/SKILL.md</li>
+<li>License: MIT (Apple&#39;s bundled device bezels are licensed by Apple for mock-ups of apps for Apple platforms only)</li>
+<li>Checked 2026-12-14: about 8.3K stars, last commit 2026-12-13</li>
+</ul>
+<h3 id="this-repo-is-already-an-agent-skill">This repo is already an agent skill</h3>
+<p>It builds a full screenshot editor, not a one-off image. Supports iPhone, iPhone Duo, iPad, Vision Pro, Apple TV, Apple Watch, CarPlay, Mac, Android phone/tablet and Play feature graphic; locales and RTL; 18 named visual styles with specs (skills/app-store-screenshots/style-prompts/) and a headline copy library (copy-ideas.md). Deck state lives in app-store-screenshots.json.</p>
+<h3 id="install-from-the-readme">Install (from the README)</h3>
+<pre><code class="language-bash">npx skills add ParthJadhav/app-store-screenshots
+npx skills add ParthJadhav/app-store-screenshots -g            # global
+npx skills add ParthJadhav/app-store-screenshots -a claude-code # one agent
+</code></pre>
+<p>Manual: git clone <a href="https://github.com/ParthJadhav/app-store-screenshots">https://github.com/ParthJadhav/app-store-screenshots</a> ~/.claude/skills/app-store-screenshots</p>
+<p>Requirements: Node.js 20.9+, and bun, pnpm, yarn or npm.</p>
+<h3 id="use">Use</h3>
+<pre><code class="language-text">Build App Store and Google Play screenshots for my app.
+</code></pre>
+<p>The skill asks for app context, source screenshots, platforms, locales, visual direction and slide count first.</p>
+<h3 id="export-sizes-examples-from-the-readme">Export sizes (examples from the README)</h3>
+<p>iPhone 6.9&quot; 1320 x 2868; iPhone 6.5&quot; 1284 x 2778; iPad 13&quot; 2064 x 2752; Mac 2880 x 1800; Play phone 1080 x 1920; Play feature graphic 1024 x 500.</p>
+<h3 id="design-standards-from-the-readme">Design standards (from the README)</h3>
+<ul>
+<li>Screenshots are ads, not documentation; each slide sells one clear user outcome.</li>
+<li>Headlines should pass the one-second thumbnail test.</li>
+<li>Adjacent slides vary layout and device placement; cross-screen elements never split required text.</li>
+</ul>
+<h3 id="example-prompt-from-the-readme">Example prompt (from the README)</h3>
+<blockquote>
+<p>Build App Store screenshots for my habit tracker. The app helps people stay consistent with simple daily routines. I want 6 slides, clean minimal style, warm neutrals, and a calm premium feel.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for App Store screenshots">npx skills add kevingsp/kevingsp.github.io --skill app-store-screenshots</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill app-store-screenshots" aria-label="Copy install command for App Store screenshots"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/app-store-screenshots.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/ParthJadhav/app-store-screenshots">ParthJadhav</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>From</span><a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div><div><span>License</span><a href="https://github.com/ParthJadhav/app-store-screenshots">MIT <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/app-store-screenshots">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/ParthJadhav/app-store-screenshots">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/app-store-screenshots.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/app-store-screenshots.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><a href="/skills/animation-vocabulary/"><span>← Previous</span><strong>Animation vocabulary</strong></a><a href="/skills/apple-design/"><span>Next →</span><strong>Apple design</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>
