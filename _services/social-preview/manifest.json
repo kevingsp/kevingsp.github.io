@@ -48,7 +48,7 @@
       "url": "/skills/",
       "file": "skills/index.html",
       "title": "Skills | NYshift",
-      "description": "44 design skills to read, download, or install, plus a reference shelf of 20 design repos. Browse the collection, copy an install command, and keep the original files.",
+      "description": "44 design skills to read, download, or install, plus a reference shelf of 21 design repos. Browse the collection, copy an install command, and keep the original files.",
       "heading": "The skills shelf.",
       "summary": "44 design skills.\nReady when you are.",
       "label": "READ · INSTALL · KEEP",
@@ -626,6 +626,19 @@
       "image": "/assets/social/skill-playful-design-router-v1.png"
     },
     {
+      "url": "/skills/product-design-rules/",
+      "file": "skills/product-design-rules/index.html",
+      "title": "Product Design Rules | NYshift",
+      "description": "Design or audit product screens against a strict written rulebook.",
+      "heading": "Product Design Rules",
+      "summary": "Design or audit product screens against a strict written rulebook.",
+      "label": "REFERENCE / PRODUCT DESIGN",
+      "kind": "skill",
+      "category": "Reference",
+      "author": "smmd999",
+      "image": "/assets/social/skills-v1.png"
+    },
+    {
       "url": "/skills/prose/",
       "file": "skills/prose/index.html",
       "title": "Prose | NYshift",
@@ -902,9 +915,9 @@
       "url": "/skills/reference/",
       "file": "skills/reference/index.html",
       "title": "Reference shelf | NYshift",
-      "description": "20 design repos from @0xclayo’s list, grouped by kind: type, color, patterns and icons, motion and video, 3D, components and workflow.",
+      "description": "21 design repos, grouped by kind: product design, type, color, patterns and icons, motion and video, 3D, components and workflow.",
       "heading": "Reference.",
-      "summary": "20 design repos.\nGrouped by kind.",
+      "summary": "21 design repos.\nGrouped by kind.",
       "label": "REFERENCE SHELF",
       "kind": "skills",
       "image": "/assets/social/skills-v1.png"
@@ -972,9 +985,9 @@
       "url": "/skills/reference/",
       "file": "skills/reference/index.html",
       "title": "Reference shelf | NYshift",
-      "description": "20 design repos from @0xclayo’s list, grouped by kind: type, color, patterns and icons, motion and video, 3D, components and workflow.",
+      "description": "21 design repos, grouped by kind: product design, type, color, patterns and icons, motion and video, 3D, components and workflow.",
       "heading": "Reference.",
-      "summary": "20 design repos.\nGrouped by kind.",
+      "summary": "21 design repos.\nGrouped by kind.",
       "label": "REFERENCE SHELF",
       "kind": "skills",
       "image": "/assets/social/skills-v1.png"

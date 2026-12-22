@@ -5,8 +5,26 @@
   "list": "@0xclayo’s list of 20 design repos",
   "listUrl": "https://x.com/0xclayo/status/2132240846791774615",
   "added": "2026-12-14",
-  "count": 20,
+  "count": 21,
   "groups": [
+    {
+      "name": "Product design",
+      "slug": "product-design",
+      "description": "Rules, examples and checks for product screens.",
+      "skills": [
+        {
+          "id": "product-design-rules",
+          "title": "Product Design Rules",
+          "summary": "Design or audit product screens against a strict written rulebook.",
+          "author": "smmd999",
+          "repoUrl": "https://github.com/smmd999/product-design-rules",
+          "license": "No license stated",
+          "page": "https://nyshift.com/skills/product-design-rules/",
+          "rawUrl": "https://nyshift.com/skills/raw/product-design-rules.txt",
+          "install": "npx skills add kevingsp/kevingsp.github.io --skill product-design-rules"
+        }
+      ]
+    },
     {
       "name": "Type",
       "slug": "type",

@@ -2,8 +2,15 @@
   "list": "@0xclayo’s list of 20 design repos",
   "listUrl": "https://x.com/0xclayo/status/2132240846791774615",
   "added": "2026-12-14",
-  "note": "Reference cards: each SKILL.md points to an upstream repo, which keeps its own license. The animate card is installed as animate-video because this collection already has Emil Kowalski’s animate.",
+  "note": "Reference cards: each SKILL.md points to an upstream repo, which keeps its own license. The animate card is installed as animate-video because this collection already has Emil Kowalski’s animate. Cards with addedBy were added by NYshift and are not from that list.",
   "groups": [
+    {
+      "name": "Product design",
+      "description": "Rules, examples and checks for product screens.",
+      "skills": [
+        "product-design-rules"
+      ]
+    },
     {
       "name": "Type",
       "description": "Fonts for headlines, interfaces and code.",
@@ -247,6 +254,17 @@
       "license": "MIT",
       "summary": "Make App Store and Google Play screenshots from real app captures.",
       "group": "Workflow"
+    },
+    "product-design-rules": {
+      "title": "Product Design Rules",
+      "author": "smmd999",
+      "authorKey": "smmd999",
+      "repoUrl": "https://github.com/smmd999/product-design-rules",
+      "license": "No license stated",
+      "summary": "Design or audit product screens against a strict written rulebook.",
+      "group": "Product design",
+      "added": "2026-12-21",
+      "addedBy": "NYshift"
     }
   }
 }

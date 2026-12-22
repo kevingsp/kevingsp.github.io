@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product Design Rules | NYshift</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/skills/style.css?v=2"><script defer src="/skills/app.js?v=2"></script><meta name="description" content="Design or audit product screens against a strict written rulebook."><meta name="theme-color" content="#0b0e0c"><meta name="application-name" content="NYshift"><meta name="apple-mobile-web-app-title" content="NYshift"><link rel="canonical" href="https://nyshift.com/skills/product-design-rules/">
+<meta property="og:site_name" content="NYshift">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Product Design Rules | NYshift">
+<meta property="og:description" content="Design or audit product screens against a strict written rulebook.">
+<meta property="og:url" content="https://nyshift.com/skills/product-design-rules/">
+<meta property="og:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:secure_url" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Design Rules | NYshift. Design or audit product screens against a strict written rulebook.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Design Rules | NYshift">
+<meta name="twitter:description" content="Design or audit product screens against a strict written rulebook.">
+<meta name="twitter:image" content="https://nyshift.com/assets/social/skills-v1.png">
+<meta name="twitter:image:alt" content="Product Design Rules | NYshift. Design or audit product screens against a strict written rulebook.">
+<link rel="icon" href="/favicon.ico?v=nyshift-2" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon-32x32.png?v=nyshift-2" type="image/png" sizes="32x32"><link rel="icon" href="/assets/nyshift/mark.svg?v=nyshift-2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=nyshift-2" sizes="180x180"><link rel="manifest" href="/site.webmanifest?v=nyshift-2">
+</head>
+<body class="skills-page detail-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="NYshift home"><img src="/assets/nyshift/mark.svg" width="28" height="28" alt=""><span>NYshift<span class="brand-dot">.</span></span></a><nav aria-label="Main navigation"><a href="/skills/">Skills</a><a href="/lab/">The Lab</a><a class="github-link" href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills">GitHub <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></nav></div></header>
+<main id="main" class="detail-main"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/skills/">Skills</a><span aria-hidden="true">/</span><a href="/skills/reference/">Reference</a><span aria-hidden="true">/</span><a href="/skills/reference/#ref-product-design">Product design</a><span aria-hidden="true">/</span><span>Product Design Rules</span></nav><div class="detail-heading"><p class="eyebrow">REFERENCE · PRODUCT DESIGN <span>/ 01</span></p><h1>Product Design Rules<span>.</span></h1><p>Design or audit product screens against a strict written rulebook.</p><div class="detail-byline"><a href="https://github.com/smmd999/product-design-rules">By smmd999 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="manual-tag reference-tag">Reference</span></div></div><div class="reading-layout"><article class="skill-content" aria-label="Skill instructions"><h2 id="product-design-rules">Product Design Rules</h2>
+<p>A rulebook that helps coding agents design and redesign product screens. It pairs numbered rules with product screenshots to study, annotated patterns to avoid, component kits and a Figma check script.</p>
+<ul>
+<li>Repo: <a href="https://github.com/smmd999/product-design-rules">https://github.com/smmd999/product-design-rules</a></li>
+<li>License: none stated in the repo. Link to it or install it from the source; do not copy its files into another project or republish them. Its README also says to use the component kits under their upstream terms.</li>
+<li>Checked 2026-12-21 at commit 8f46d1b</li>
+</ul>
+<h3 id="when-to-use-it">When to use it</h3>
+<ul>
+<li>Redesigning an existing product screen from a screenshot or a live app.</li>
+<li>Auditing a screen against specific rules for text, typography, icons, avatars, borders, spacing and layout.</li>
+<li>Reviewing work with its final checklist before showing it to anyone.</li>
+</ul>
+<h3 id="what-is-in-the-repo">What is in the repo</h3>
+<ul>
+<li>PRODUCT-DESIGN-RULES.md: the full rules, a workflow and a final checklist. Start here.</li>
+<li>reference-library/: product and avatar screenshots, with notes on what to learn from them.</li>
+<li>avoid/: annotated images of patterns to avoid.</li>
+<li>kits/: three component kits. Lime suits warm consumer and fintech apps, Coss UI suits neutral SaaS, and Bencho has playful interactive React blocks.</li>
+<li>checks/figma-check.js: an automated check for Figma designs.</li>
+<li>examples/: before and after redesigns.</li>
+</ul>
+<h3 id="how-to-install-from-the-repo">How to install (from the repo)</h3>
+<pre><code class="language-bash">npx skills@latest add smmd999/product-design-rules --skill product-design-rules
+</code></pre>
+<p>Add -g to install it for every project. Keep the whole folder together, because the rules point to the images and kits.</p>
+<h3 id="gotchas">Gotchas</h3>
+<ul>
+<li>This card and the full skill share a name. Install one or the other in a project, not both.</li>
+<li>The full skill is written to run on any UI task, so it can compete with other design skills. Name the one you want in your prompt.</li>
+<li>Its install prompt opts in to a daily update check that pulls new instructions from the repo. Leave that part out to stay on a version you have read.</li>
+<li>It asks the agent to open many images at full size, which uses a lot of context.</li>
+<li>The screenshots are for study. Adapt the principles, and do not copy another product&#39;s screen.</li>
+</ul>
+<h3 id="example-prompt">Example prompt</h3>
+<blockquote>
+<p>Using Product Design Rules as reference, audit this dashboard screen. List the rules it breaks, most important first, then redesign the core working screen in our own colors and components. Run the final checklist before you show me.</p>
+</blockquote>
+</article><aside class="skill-tools" aria-label="Get this skill"><h2>Use this skill</h2><p class="tool-note">A short guide that points your agent to the repo. Check the repo’s license before you ship.</p><div class="terminal"><span class="terminal-sigil" aria-hidden="true">$</span><code tabindex="0" aria-label="Copy install command for Product Design Rules">npx skills add kevingsp/kevingsp.github.io --skill product-design-rules</code><button type="button" class="copy-button" data-copy="npx skills add kevingsp/kevingsp.github.io --skill product-design-rules" aria-label="Copy install command for Product Design Rules"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div><a class="button primary" href="/skills/raw/product-design-rules.txt" download="SKILL.md"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Markdown</a><p class="download-note">Markdown contains the instructions. Use the install command or <a href="/skills/downloads/nyshift-design-skills-51acd8d.zip" download>complete ZIP</a> for references and assets.</p><div class="skill-meta"><div><span>Author</span><a href="https://github.com/smmd999/product-design-rules">smmd999</a></div><div><span>Kind</span><span>Reference card</span></div><div><span>Group</span><a href="/skills/reference/#ref-product-design">Product design</a></div><div><span>From</span><span>Added by NYshift</span></div><div><span>License</span><a href="https://github.com/smmd999/product-design-rules">No license stated <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div><div class="tool-links"><a href="https://github.com/kevingsp/kevingsp.github.io/tree/master/.agents/skills/product-design-rules">Files in your repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://github.com/smmd999/product-design-rules">Upstream repo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="/skills/raw/product-design-rules.txt">View raw Markdown <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button type="button" class="text-button" data-copy="https://nyshift.com/skills/raw/product-design-rules.txt">Copy raw URL <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></aside></div><nav class="skill-pagination" aria-label="More skills"><span></span><a href="/skills/maple-mono/"><span>Next →</span><strong>Maple Mono</strong></a></nav></main><footer class="site-footer"><div><a href="/">NYshift</a><span>Collected for the next thing you make.</span></div><p>Skills by their original authors. Curated through <a href="https://www.playfuldesign.app/skills">Playful Design</a>, with reference cards from <a href="https://x.com/0xclayo/status/2132240846791774615">@0xclayo’s list</a>.</p><a href="/skills/llms.txt">For agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></body></html>

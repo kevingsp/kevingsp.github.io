@@ -1,6 +1,6 @@
 # NYshift skills
 
-A hosted copy of 44 design skills curated through Playful Design, plus a reference shelf of 20 cards from @0xclayo's list (https://x.com/0xclayo/status/2132240846791774615), grouped by kind. Each reference card points to an upstream repo that keeps its own license.
+A hosted copy of 44 design skills curated through Playful Design, plus a reference shelf of 21 cards, grouped by kind. 20 come from @0xclayo's list (https://x.com/0xclayo/status/2132240846791774615). Each reference card points to an upstream repo that keeps its own license.
 Original instructions are preserved. Markdown downloads contain instructions only; the complete ZIP includes all references, scripts, assets, and supplied licenses.
 
 - Catalog: https://nyshift.com/skills/
@@ -8,7 +8,7 @@ Original instructions are preserved. Markdown downloads contain instructions onl
 - Reference shelf: https://nyshift.com/skills/reference/
 - Reference shelf JSON: https://nyshift.com/skills/reference.json
 - Complete ZIP: https://nyshift.com/skills/downloads/nyshift-design-skills-51acd8d.zip
-- ZIP SHA-256: dccc819396ba53e95c89ced61e027adbd340a234cfdc90ed1f5feca5b44128db
+- ZIP SHA-256: 73bfa02206acb397f5c8cd02f500b4b8bb910b094fcfb979fe97828c6d79177b
 - Upstream commit (Playful Design skills): 51acd8d581c1a64f7b6d91aeb3a800c4671883ac
 - Install all: npx skills add kevingsp/kevingsp.github.io
 - Install one: npx skills add kevingsp/kevingsp.github.io --skill <name>
@@ -61,6 +61,10 @@ Original instructions are preserved. Markdown downloads contain instructions onl
 - [Write Swift](https://nyshift.com/skills/raw/write-swift.txt): Write modern Swift with clear models and safe concurrency. By Emil Kowalski.
 
 ## Reference shelf
+
+### Product design
+
+- [Product Design Rules](https://nyshift.com/skills/raw/product-design-rules.txt): Design or audit product screens against a strict written rulebook. Reference card for https://github.com/smmd999/product-design-rules (No license stated).
 
 ### Type
 

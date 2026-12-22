@@ -13,7 +13,7 @@ const pages=[
  {url:'/404.html',file:'404.html',title:'Find your next shift | NYshift',description:'Explore NYshift: ideas after hours, useful experiments in The Lab, MapleDiff, and a library of design skills.',heading:'NYshift',summary:'Ideas after hours.\nThings worth making.',label:'EXPLORE THE LAB',kind:'home'},
 ];
 for(const s of registry.skills)pages.push({url:s.path,file:s.path.slice(1)+'index.html',title:s.title+' | NYshift',description:s.summary,heading:s.title,summary:s.summary,label:s.reference?'REFERENCE / '+s.group.toUpperCase():s.category.toUpperCase()+' / DESIGN SKILL',kind:'skill',category:s.category,author:s.author,...(s.reference?{image:'/assets/social/skills-v1.png'}:{})});
-pages.push({url:'/skills/reference/',file:'skills/reference/index.html',title:'Reference shelf | NYshift',description:refs+' design repos from @0xclayo’s list, grouped by kind: type, color, patterns and icons, motion and video, 3D, components and workflow.',heading:'Reference.',summary:refs+' design repos.\nGrouped by kind.',label:'REFERENCE SHELF',kind:'skills',image:'/assets/social/skills-v1.png'});
+pages.push({url:'/skills/reference/',file:'skills/reference/index.html',title:'Reference shelf | NYshift',description:refs+' design repos, grouped by kind: product design, type, color, patterns and icons, motion and video, 3D, components and workflow.',heading:'Reference.',summary:refs+' design repos.\nGrouped by kind.',label:'REFERENCE SHELF',kind:'skills',image:'/assets/social/skills-v1.png'});
 for(const entry of saved){
  if(!/^[a-f0-9]{20}$/.test(entry.id))throw Error('Invalid saved-entry id');
  const file=`lab/maplediff/${entry.id}/index.html`,target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});

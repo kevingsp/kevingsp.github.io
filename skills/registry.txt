@@ -41,6 +41,7 @@ motion-skills	https://nyshift.com/skills/raw/motion-skills.txt	Make motion graph
 pattern-craft	https://nyshift.com/skills/raw/pattern-craft.txt	Drop in a subtle CSS background pattern or gradient.
 pick-ui-library	https://nyshift.com/skills/raw/pick-ui-library.txt	Choose a maintained library for a specific interface problem.
 playful-design-router	https://nyshift.com/skills/raw/playful-design-router.txt	Choose the right design skill for the task at hand.
+product-design-rules	https://nyshift.com/skills/raw/product-design-rules.txt	Design or audit product screens against a strict written rulebook.
 prose	https://nyshift.com/skills/raw/prose.txt	Write clear posts, case studies, and design breakdowns.
 prototype	https://nyshift.com/skills/raw/prototype.txt	Compare several working design directions before choosing one.
 remove-animations	https://nyshift.com/skills/raw/remove-animations.txt	Remove motion that makes an interface slower or harder to use.
